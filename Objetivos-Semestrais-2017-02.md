@@ -1,5 +1,3 @@
-# Objetivos Semestrais - 2017.2
-
 ## Milestones
 
 * [Documentar Infra do LAPPIS](https://github.com/lappis-unb/chef-lappis/milestone/1)
